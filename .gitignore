@@ -1,0 +1,38 @@
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDF files
+*.pdf
+
+# Image files (excluding project images)
+Тест*.jpg
+Тест*.png
+
+# Document files
+*.docx
+*.doc
+*.pptx
+*.ppt
+
+# Logs
+*.log
+
+# Node modules
+node_modules/

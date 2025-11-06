@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Крипто-гаманець</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+	  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <div class="header">
+        <div class="wallet-names">
+            <span class="wallet-name active">ETH</span>
+            <span class="wallet-name ">ERC20</span>
+            <span class="wallet-name">BTC</span>
+        </div>
+    </div>
+    <div class="wallet-container">
+        <div class="wallet-info" id="ethWrapper" >
+            <h2>Ethereum</h2>
+            <p>Balance: <span id="ethBalance" > 4.250</span> ETH </p>
+            <hr>
+            <p>Account: <span id="ethAccount">0xC8BfA7c694b8c21Cdc87242d1931FC58606d1d</span></p>
+            <hr>
+            <h3>Send</h3>
+        </div>
+        <div class="send-form">
+            <div class="input-fields">
+                <input type="text" id="ethSendTo" value="0xC6BdFA7e694db5621CdcB7242d1931FC586f6d1d"  placeholder="Receiver" />
+                <input type="number" id="ethSendAmount" min="0" value="0.0001" placeholder="Amount" />
+            </div>
+            <button id="ethSendButton" class="send-button">Send</button>
+        </div>
+    </div>
+	<script src="https://cdn.ethers.io/lib/ethers-5.2.umd.min.js"
+   type="application/javascript"></script>
+<script src="index.js"> </script>
+</body>
+</html>
